@@ -20,10 +20,14 @@ public class Calculator {
         }
         return (double) a / b;
     }
+    public int addAgain(int a, int b) {
+        int result = a + b;
+        return result;
+    }
 
     public static void main(String[] args) {
     	
-    	int unusedVariable = 100;
+    	
 
         Calculator calculator = new Calculator();
 
