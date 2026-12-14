@@ -20,14 +20,19 @@ public class Calculator {
         }
         return (double) a / b;
     }
-    public void badCode() {
-        System.out.println("Starting");
-        System.out.println("Starting");
-        System.out.println("Starting");
-        System.out.println("Starting");
-        System.out.println("Starting");
-    }
+    public boolean isPositive(int number) {
 
+        if (number > 0) {
+            return true;
+        } else if (number < 0) {
+            return false;
+        } else if (number > 0) {
+            return true;
+        } else {
+            return false;
+        }
+
+    }
     public static void main(String[] args) {
     	
     	
