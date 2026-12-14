@@ -20,9 +20,12 @@ public class Calculator {
         }
         return (double) a / b;
     }
-    public int addAgain(int a, int b) {
-        int result = a + b;
-        return result;
+    public void badCode() {
+        System.out.println("Starting");
+        System.out.println("Starting");
+        System.out.println("Starting");
+        System.out.println("Starting");
+        System.out.println("Starting");
     }
 
     public static void main(String[] args) {
